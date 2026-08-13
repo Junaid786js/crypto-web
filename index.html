@@ -3,18 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CryptoVault - Investment Platform</title>
+    <title>Crypto Vault - Master Admin & User Portal</title>
     <style>
-        body { font-family: Arial, sans-serif; background: #0f172a; color: #fff; text-align: center; padding: 50px; }
-        h1 { color: #38bdf8; }
-        .box { background: #1e293b; padding: 20px; border-radius: 10px; display: inline-block; margin-top: 20px; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0b0f19; color: #fff; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: #111827; padding: 25px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); border: 1px solid #1f2937; }
+        h2, h3 { color: #38bdf8; text-align: center; }
+        .card { background: #1f2937; padding: 15px; margin: 15px 0; border-radius: 8px; border-left: 4px solid #38bdf8; }
+        input, select { width: 100%; padding: 10px; margin: 8px 0; background: #111827; border: 1px solid #374151; border-radius: 6px; color: #fff; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #2563eb; border: none; border-radius: 6px; color: #fff; font-weight: bold; cursor: pointer; margin-top: 5px; }
+        button:hover { background: #1d4ed8; }
+        .admin-badge { background: #dc2626; color: white; padding: 3px 8px; border-radius: 4px; font-size: 12px; }
     </style>
 </head>
 <body>
-    <h1>CryptoVault Investment</h1>
-    <div class="box">
-        <p>Welcome to your professional crypto investment platform!</p>
-        <h3>Plans Coming Soon...</h3>
+    <div class="container">
+        <h2>Crypto Vault Platform</h2>
+        <p style="text-align: center; color: #9ca3af;">24-Hour Daily Profit & Secure Admin Controlled System</p>
+        
+        <div class="card">
+            <h3>User Dashboard Simulation</h3>
+            <p><strong>Balance:</strong> $0.00 | <strong>24h Profit:</strong> Active</p>
+            <p><strong>Referral Commission:</strong> Enabled</p>
+            <button onclick="alert('Deposit request sent to Admin!')">Deposit Funds</button>
+        </div>
+
+        <div class="card">
+            <h3><span class="admin-badge">Admin Master Panel</span></h3>
+            <p>Full control over Withdrawals, Limits, and User Profits.</p>
+            <input type="text" id="adminUser" placeholder="Enter Username to Manage">
+            <input type="number" id="adminAmt" placeholder="Set Approved Amount / Withdrawal Limit">
+            <button onclick="alert('Admin settings updated successfully!')" style="background: #16a34a;">Approve & Save Changes</button>
+        </div>
     </div>
 </body>
 </html>
